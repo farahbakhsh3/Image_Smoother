@@ -24,7 +24,7 @@ image_height, image_width, image_channel = image.shape
 image_out = np.zeros_like(image, "uint8")
 
 printDetails(image, "Original image")
-printDetails(image, "Filtered image")
+printDetails(image_out, "Filtered image")
 
 for row in tqdm(range(image_height)):
     for col in range(image_width):
